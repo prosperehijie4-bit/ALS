@@ -1,0 +1,121 @@
+body{
+    margin: 0;
+    background-color: #222121;
+}
+.header{
+    display: flex;
+    flex: 1;
+    margin-top: -9px;
+    margin-left: -10px;
+    margin-right: -8px;
+    height: 40px;
+    background-color: red;
+}
+/* .sidebar{
+    position: fixed;
+    margin-left: -8px;
+    background-color: green;
+    height: 700px;
+    width: 75px;
+} */
+#demo{
+    margin-left: 0px;
+    margin-top: 2px;
+}
+.intro{
+    position: relative;
+}
+/* .intro2{
+    position: absolute;
+    font-size: 40px;
+    font-stretch: ultra-condensed;
+    font-weight: bold;
+    color: red;
+    left: 450px;
+    letter-spacing: 10px;
+} */
+.intro-text{
+    margin-left: -30px;
+    width: 1400px;
+    height: 100px;
+    background-color: rgb(88, 9, 9);
+    margin-top: -120px;
+    z-index: 15;
+    position: fixed;
+}
+.header{
+    display: flex;
+    padding-top: 20px;
+    justify-content: space-evenly;
+    position: fixed;
+    z-index: 12;
+    margin-top: -200px;
+    background-color: rgb(53, 2, 2);
+    width: 1368px;
+    height: 60px;
+}
+.p{
+    padding-top: 20px;
+    cursor: pointer;
+    color: rgb(224, 150, 150);
+    background-color: rgb(53, 2, 2);
+}
+.p:hover{
+    background-color: rgb(165, 1, 1);
+    color: whitesmoke;
+}
+.profile{
+    margin-top: 5px;
+    border-style: solid;
+    border-width: 0px;
+    border-radius: 50px;
+    cursor: pointer;
+    background-color: brown;
+    height: 50px;
+    width: 50px;
+}
+.All_divs{
+    margin-top: 00px;
+    margin-left: 20px;
+    margin-right: 10px;
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr ;
+    column-gap: 50px;
+    row-gap: 10px;
+    z-index: -1;
+ }
+.all{
+    position: relative;
+    margin-bottom: 50px;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    color: #ffffffd7;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-color: lightgray;
+    border-style: solid;
+    border-radius: 20px;
+    width: 220px;
+    height: 310px;
+}
+.All_divs2{
+    margin-top: 50px;
+    margin-left: 20px;
+    margin-right: 10px;
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr ;
+    column-gap: 20px;
+    row-gap: 10px;
+    z-index: -1;
+}
+.header3{
+    z-index: 100;
+    background-color: rgb(88, 9, 9);
+    width: 83.9rem;
+    height: 100px;
+}
+
+
+
